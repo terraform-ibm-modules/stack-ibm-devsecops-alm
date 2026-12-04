@@ -2,7 +2,7 @@ module github.com/terraform-ibm-modules/stack-ibm-devsecops-alm
 
 go 1.26.10
 
-toolchain go1.27.3
+toolchain go1.27.4
 
 require (
 	github.com/stretchr/testify v1.12.1
